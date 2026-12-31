@@ -1,10 +1,12 @@
 # Sub-Bit and Near-1-Bit Quantization of 35B Mixture-of-Experts Language Models on a Single Consumer GPU
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25819128.svg)](https://doi.org/10.5281/zenodo.25819128)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--2902--7856-A6CE39?logo=orcid)](https://orcid.org/0009-0003-2902-7856)
 [![Paper](https://img.shields.io/badge/Manuscript-PDF-red.svg)](paper/main.pdf)
 [![Paper License: CC BY 4.0](https://img.shields.io/badge/Paper-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 **Author:** Ethan Louderback ([ORCID: 0009-0003-2902-7856](https://orcid.org/0009-0003-2902-7856))  
+**Zenodo DOI:** [10.5281/zenodo.25819128](https://doi.org/10.5281/zenodo.25819128) ([Zenodo Record](https://zenodo.org/records/25819128))  
 **Manuscript PDF:** [`paper/main.pdf`](paper/main.pdf)
 
 ---
@@ -74,4 +76,19 @@ Our framework combines:
 ```bash
 python paper/generate_figures.py
 cd paper && pdflatex main.tex && bibtex main && pdflatex main.tex && pdflatex main.tex
+```
+
+## Citation
+
+```bibtex
+@misc{louderback2026subbit,
+  author       = {Louderback, Ethan},
+  title        = {{Sub-Bit and Near-1-Bit Quantization of 35B Mixture-of-Experts Language Models on a Single Consumer GPU via 24-Dimensional Algebraic Lattices, Variance-Preserving Rescaling, and Trust-Region Discrete PV-Tuning}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25819128},
+  url          = {https://doi.org/10.5281/zenodo.25819128}
+}
 ```
