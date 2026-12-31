@@ -1,0 +1,194 @@
+{
+  "config": "target_075",
+  "tier1a_steps": 0,
+  "microkl_steps": 36,
+  "cal_chunks": 48,
+  "desc": "0.75 BPW Global: 4-tier (16 G2, 16 Le, 16 G1, 16 P50) + INT3-g128 Attn + FP16 Routers",
+  "fp_ppl": 10.213847663874066,
+  "bpw_global_non_embed": 0.7503845653406811,
+  "bpw_experts": 0.6458375652631124,
+  "bpw_attn": 3.1328125,
+  "wikitext2_ppl_tier0": 64.78368341950917,
+  "wikitext2_nll_tier0": 4.171053772569869,
+  "wikitext2_ppl": 34.43500821638022,
+  "wikitext2_nll": 3.539073727602128,
+  "generations": [
+    "The theory of general relativity describes gravity as a matter of gravity.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n amongst the",
+    "In computer science, a hash table is used to determine the number of people in the game.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+  ],
+  "microkl_info": {
+    "microkl_steps": 36,
+    "kl_start": 0.6142283380031586,
+    "kl_end": 1.265569269657135,
+    "microkl_seconds": 1985.7,
+    "loss_history": [
+      0.6142,
+      0.495,
+      0.5293,
+      2.37,
+      2.1613,
+      2.1134,
+      0.5526,
+      0.4937,
+      0.4917,
+      1.6398,
+      1.7737,
+      1.9002,
+      0.4372,
+      0.38,
+      0.386,
+      1.352,
+      1.5926,
+      1.6151,
+      0.3578,
+      0.3188,
+      0.3276,
+      1.1695,
+      1.4173,
+      1.442,
+      0.3161,
+      0.2825,
+      0.2884,
+      1.0316,
+      1.2908,
+      1.3351,
+      0.2952,
+      0.2619,
+      0.2702,
+      0.9625,
+      1.2195,
+      1.2656
+    ]
+  },
+  "ptq_seconds": 2732.0,
+  "layer_logs": [
+    {
+      "layer": 0,
+      "attn_h_err_mean": 0.04358288922728015,
+      "exp_bpw": 0.6480491558710734,
+      "herm_applied": 52,
+      "res_cos_to_fp": 0.9810894131660461,
+      "sec": 38.7
+    },
+    {
+      "layer": 1,
+      "attn_h_err_mean": 0.08931484654758222,
+      "exp_bpw": 0.6472204923629761,
+      "herm_applied": 50,
+      "res_cos_to_fp": 0.956503689289093,
+      "sec": 36.8
+    },
+    {
+      "layer": 2,
+      "attn_h_err_mean": 0.11314112406563162,
+      "exp_bpw": 0.6454893747965494,
+      "herm_applied": 51,
+      "res_cos_to_fp": 0.9277844429016113,
+      "sec": 36.9
+    },
+    {
+      "layer": 3,
+      "attn_h_err_mean": 0.11131351852379585,
+      "exp_bpw": 0.6456536849339803,
+      "herm_applied": 39,
+      "res_cos_to_fp": 0.9018139243125916,
+      "sec": 36.7
+    },
+    {
+      "layer": 4,
+      "attn_h_err_mean": 0.11522913637670201,
+      "exp_bpw": 0.6450829108556112,
+      "herm_applied": 50,
+      "res_cos_to_fp": 0.8839052319526672,
+      "sec": 36.7
+    },
+    {
+      "layer": 5,
+      "attn_h_err_mean": 0.11485143321535438,
+      "exp_bpw": 0.6438609759012858,
+      "herm_applied": 51,
+      "res_cos_to_fp": 0.8736721873283386,
+      "sec": 36.3
+    },
+    {
+      "layer": 6,
+      "attn_h_err_mean": 0.11075271929227656,
+      "exp_bpw": 0.643842339515686,
+      "herm_applied": 42,
+      "res_cos_to_fp": 0.8701767325401306,
+      "sec": 36.9
+    },
+    {
+      "layer": 7,
+      "attn_h_err_mean": 0.11881147032533677,
+      "exp_bpw": 0.643252452214559,
+      "herm_applied": 37,
+      "res_cos_to_fp": 0.8658189177513123,
+      "sec": 36.4
+    },
+    {
+      "layer": 8,
+      "attn_h_err_mean": 0.11677113871709555,
+      "exp_bpw": 0.6446761687596639,
+      "herm_applied": 32,
+      "res_cos_to_fp": 0.8606292605400085,
+      "sec": 36.3
+    },
+    {
+      "layer": 9,
+      "attn_h_err_mean": 0.12227169141897812,
+      "exp_bpw": 0.64561394850413,
+      "herm_applied": 21,
+      "res_cos_to_fp": 0.8641213178634644,
+      "sec": 36.5
+    },
+    {
+      "layer": 10,
+      "attn_h_err_mean": 0.11385999772907131,
+      "exp_bpw": 0.6473648150761923,
+      "herm_applied": 4,
+      "res_cos_to_fp": 0.8605068922042847,
+      "sec": 36.5
+    },
+    {
+      "layer": 11,
+      "attn_h_err_mean": 0.11192495143180803,
+      "exp_bpw": 0.6455353498458862,
+      "herm_applied": 3,
+      "res_cos_to_fp": 0.8655132055282593,
+      "sec": 36.5
+    },
+    {
+      "layer": 12,
+      "attn_h_err_mean": 0.10936769316096367,
+      "exp_bpw": 0.6452504396438599,
+      "herm_applied": 0,
+      "res_cos_to_fp": 0.862263023853302,
+      "sec": 36.4
+    },
+    {
+      "layer": 13,
+      "attn_h_err_mean": 0.10881450550118812,
+      "exp_bpw": 0.6456575393676758,
+      "herm_applied": 0,
+      "res_cos_to_fp": 0.853454053401947,
+      "sec": 36.6
+    },
+    {
+      "layer": 14,
+      "attn_h_err_mean": 0.10596412607939909,
+      "exp_bpw": 0.6467159589131674,
+      "herm_applied": 2,
+      "res_cos_to_fp": 0.8531497120857239,
+      "sec": 36.4
+    },
+    {
+      "layer": 15,
+      "attn_h_err_mean": 0.09622186315617373,
+      "exp_bpw": 0.6501354376475016,
+      "herm_applied": 10,
+      "res_cos_to_fp": 0.8719546794891357,
+      "sec": 36.2
+    }
+  ]
+}

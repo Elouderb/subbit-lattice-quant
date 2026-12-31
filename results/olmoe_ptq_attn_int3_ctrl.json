@@ -1,0 +1,129 @@
+{
+  "config": "attn_int3_ctrl",
+  "desc": "Control: Attention INT3-g128 Hadamard-LDLQ, Experts FP BF16",
+  "fp_ppl": 10.213847663874066,
+  "bpw_global_non_embed": 15.485483492577082,
+  "bpw_experts": 16.0,
+  "bpw_attn": 3.1328125,
+  "wikitext2_ppl": 10.71521074896315,
+  "wikitext2_nll": 2.371664297324104,
+  "generations": [
+    "The theory of general relativity describes gravity as a consequence of the curvature of spacetime. The curvature is caused by the presence of mass. The curvature",
+    "In computer science, a hash table is a data structure that maps keys to values. The primary operation of a hash table is to retrieve the"
+  ],
+  "ptq_seconds": 164.5,
+  "layer_logs": [
+    {
+      "layer": 0,
+      "attn_h_err_mean": 0.042784358542398926,
+      "exp_bpw": 16.0,
+      "herm_applied": 0,
+      "sec": 4.8
+    },
+    {
+      "layer": 1,
+      "attn_h_err_mean": 0.08534808573886124,
+      "exp_bpw": 16.0,
+      "herm_applied": 0,
+      "sec": 3.7
+    },
+    {
+      "layer": 2,
+      "attn_h_err_mean": 0.11019163317576428,
+      "exp_bpw": 16.0,
+      "herm_applied": 0,
+      "sec": 3.7
+    },
+    {
+      "layer": 3,
+      "attn_h_err_mean": 0.11044690422721182,
+      "exp_bpw": 16.0,
+      "herm_applied": 0,
+      "sec": 3.9
+    },
+    {
+      "layer": 4,
+      "attn_h_err_mean": 0.11596426441786939,
+      "exp_bpw": 16.0,
+      "herm_applied": 0,
+      "sec": 3.7
+    },
+    {
+      "layer": 5,
+      "attn_h_err_mean": 0.11720803666472107,
+      "exp_bpw": 16.0,
+      "herm_applied": 0,
+      "sec": 3.6
+    },
+    {
+      "layer": 6,
+      "attn_h_err_mean": 0.11337184114646806,
+      "exp_bpw": 16.0,
+      "herm_applied": 0,
+      "sec": 3.5
+    },
+    {
+      "layer": 7,
+      "attn_h_err_mean": 0.12151774834055298,
+      "exp_bpw": 16.0,
+      "herm_applied": 0,
+      "sec": 3.6
+    },
+    {
+      "layer": 8,
+      "attn_h_err_mean": 0.12103077074426558,
+      "exp_bpw": 16.0,
+      "herm_applied": 0,
+      "sec": 3.6
+    },
+    {
+      "layer": 9,
+      "attn_h_err_mean": 0.128389026814652,
+      "exp_bpw": 16.0,
+      "herm_applied": 0,
+      "sec": 3.5
+    },
+    {
+      "layer": 10,
+      "attn_h_err_mean": 0.12215616474729037,
+      "exp_bpw": 16.0,
+      "herm_applied": 0,
+      "sec": 3.4
+    },
+    {
+      "layer": 11,
+      "attn_h_err_mean": 0.12120800184182579,
+      "exp_bpw": 16.0,
+      "herm_applied": 0,
+      "sec": 3.6
+    },
+    {
+      "layer": 12,
+      "attn_h_err_mean": 0.12017324169710726,
+      "exp_bpw": 16.0,
+      "herm_applied": 0,
+      "sec": 3.5
+    },
+    {
+      "layer": 13,
+      "attn_h_err_mean": 0.12032196434944353,
+      "exp_bpw": 16.0,
+      "herm_applied": 0,
+      "sec": 3.4
+    },
+    {
+      "layer": 14,
+      "attn_h_err_mean": 0.11795511103599521,
+      "exp_bpw": 16.0,
+      "herm_applied": 0,
+      "sec": 3.6
+    },
+    {
+      "layer": 15,
+      "attn_h_err_mean": 0.10888753692894174,
+      "exp_bpw": 16.0,
+      "herm_applied": 0,
+      "sec": 3.4
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "bpw_total": 1.0280597436995733,
+  "bpw_lat": 1.00048828125,
+  "bpw_lr": 0.0,
+  "mean_h_err": 0.21329409881533345,
+  "mean_w_err": 0.6528261601924896,
+  "time_s": 349.0666787996888,
+  "nll": 5.342034356701397,
+  "ppl": 208.93733128744125,
+  "preset": "golay2_100",
+  "name": "T0: Golay2-24 (1.00) + Outliers + LDLQ + BCD3",
+  "model": "NousResearch/Hermes-3-Llama-3.2-3B"
+}

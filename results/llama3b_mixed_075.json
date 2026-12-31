@@ -1,0 +1,13 @@
+{
+  "bpw_total": 0.7430216471354166,
+  "bpw_lat": 0.625244140625,
+  "bpw_lr": 0.11208089192708333,
+  "mean_h_err": 0.2732153826806243,
+  "mean_w_err": 0.695321971360518,
+  "time_s": 565.0709731001407,
+  "nll": 7.874777478481225,
+  "ppl": 2630.10087113812,
+  "preset": "mixed_075",
+  "name": "Mixed: Attn Golay2+LR32, MLP Golay+LR64 [~0.75]",
+  "model": "NousResearch/Hermes-3-Llama-3.2-3B"
+}

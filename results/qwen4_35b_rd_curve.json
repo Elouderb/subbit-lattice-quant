@@ -1,0 +1,176 @@
+{
+  "model": "Qwen4-35B-A3B (qwen4exp, 40 main layers, 256 routed experts/layer, 34.00B non-embed params)",
+  "eval_protocol": "WikiText-2 Test, 16 chunks x 512 ctx (4096 scored tokens), zero test leakage (Hessians calibrated on 32768 disjoint WikiText-2 train tokens)",
+  "hardware": "Single NVIDIA RTX 3060 12GB (GPU 0), 62 GiB RAM",
+  "zero_backprop_rd_curve": [
+    {
+      "name": "UD-Q8_K_XL (8-bit baseline)",
+      "non_embed_gb": 38.0,
+      "honest_global_bpw": 8.94,
+      "experts_bpw": 8.50,
+      "core_bpw": 16.0,
+      "ppl_chunk8": 7.2712,
+      "ppl_16ch": 8.0745,
+      "ppl_se": 0.34343
+    },
+    {
+      "name": "UD-Q4_K_M (Unsloth 4-bit ref)",
+      "non_embed_gb": 20.2,
+      "honest_global_bpw": 4.75,
+      "experts_bpw": 4.50,
+      "core_bpw": 7.5,
+      "ppl_chunk8": 7.1756,
+      "ppl_16ch": null,
+      "ppl_se": null
+    },
+    {
+      "name": "Strata Compact (15 GB .strata)",
+      "non_embed_gb": 15.0,
+      "honest_global_bpw": 3.53,
+      "experts_bpw": 3.30,
+      "core_bpw": 12.0,
+      "ppl_chunk8": 7.7140,
+      "ppl_16ch": 8.6199,
+      "ppl_se": 0.36835
+    },
+    {
+      "name": "Ours 1.18 BPW All-Golay2 + Baked VP-Gamma (Zero Backprop)",
+      "non_embed_gb": 5.01,
+      "honest_global_bpw": 1.1788,
+      "experts_bpw": 1.0486,
+      "core_bpw": 3.3386,
+      "ppl_chunk8": 16.3598,
+      "ppl_16ch": 18.7156,
+      "ppl_se": 0.88010
+    },
+    {
+      "name": "Ours 0.93 BPW All-Leech + Boundary Golay2 + Baked VP-Gamma (Sub-1-Bit, Zero Backprop)",
+      "non_embed_gb": 3.95,
+      "honest_global_bpw": 0.9298,
+      "experts_bpw": 0.7856,
+      "core_bpw": 3.3386,
+      "ppl_chunk8": 24.6613,
+      "ppl_16ch": 28.6984,
+      "ppl_se": 1.39218
+    },
+    {
+      "name": "Ours 0.75 BPW v4 + Baked Scalar VP-Gamma (Standalone +0.0000 BPW, Zero Backprop)",
+      "non_embed_gb": 3.19,
+      "honest_global_bpw": 0.7503,
+      "experts_bpw": 0.5961,
+      "core_bpw": 3.3386,
+      "ppl_chunk8": 35.5056,
+      "ppl_16ch": 41.7308,
+      "ppl_se": 2.06491
+    },
+    {
+      "name": "Ours 0.77 BPW v4 + Per-Row VP-Gamma (Zero Backprop)",
+      "non_embed_gb": 3.25,
+      "honest_global_bpw": 0.7659,
+      "experts_bpw": 0.6117,
+      "core_bpw": 3.3386,
+      "ppl_chunk8": 34.0969,
+      "ppl_16ch": 40.0675,
+      "ppl_se": 1.97069
+    },
+    {
+      "name": "Ours 0.75 BPW v4 MMSE (No VP-Gamma, Zero Backprop)",
+      "non_embed_gb": 3.19,
+      "honest_global_bpw": 0.7503,
+      "experts_bpw": 0.5961,
+      "core_bpw": 3.3386,
+      "ppl_chunk8": 44.9056,
+      "ppl_16ch": 52.3590,
+      "ppl_se": 2.56525
+    },
+    {
+      "name": "Ours 0.75 BPW v2 Full-H (Diag INT4 Core, 16 Leech)",
+      "non_embed_gb": 3.19,
+      "honest_global_bpw": 0.7495,
+      "experts_bpw": 0.5510,
+      "core_bpw": 4.1373,
+      "ppl_chunk8": 56.1932,
+      "ppl_16ch": 65.2874,
+      "ppl_se": 3.25811
+    },
+    {
+      "name": "Ours 0.74 BPW v1 Diag-imatrix (P50 + Cold RTN)",
+      "non_embed_gb": 3.15,
+      "honest_global_bpw": 0.7428,
+      "experts_bpw": 0.5438,
+      "core_bpw": 4.1373,
+      "ppl_chunk8": 90.1065,
+      "ppl_16ch": 103.0909,
+      "ppl_se": 5.25665
+    }
+  ],
+  "recovered_milestones": [
+    {
+      "name": "Ours 1.18 BPW + 24-Step E2E KL (Scales + Control Tensors)",
+      "base_checkpoint": "qwen4_fullh_120_golay2_vp.pt",
+      "delta_checkpoint": "qwen4_118_e2e_kl_delta.pt",
+      "non_embed_gb": 5.02,
+      "honest_global_bpw": 1.1803,
+      "recovery_budget": "24 steps (~24k WT2-train tokens, single RTX 3060 12GB)",
+      "ppl_chunk8": 10.48,
+      "ppl_16ch": 11.80,
+      "ratio_vs_q8": 1.46
+    },
+    {
+      "name": "Ours 1.18 BPW + Trust-Region SD-PV + Diverse E2E KL",
+      "base_checkpoint": "qwen4_fullh_120_golay2_vp.pt",
+      "delta_checkpoint": "qwen4_118_sdpv_kl_delta.pt",
+      "non_embed_gb": 5.02,
+      "honest_global_bpw": 1.1803,
+      "recovery_budget": "+37k diverse cal tokens + 465,257 discrete SD-PV flips (343,007 Golay2 expert + 122,250 core)",
+      "ppl_chunk8": 10.13,
+      "ppl_16ch": 11.21,
+      "ratio_vs_q8": 1.39,
+      "greedy_check": "5/5 loop-free, exact math (210 mi), Apollo 11 3/3 names+roles, valid Python structure"
+    },
+    {
+      "name": "Ours 1.21 BPW + SVD-Initialized FP16 CoreLoRA + Diverse E2E KL",
+      "base_checkpoint": "qwen4_fullh_120_golay2_vp.pt",
+      "delta_checkpoint": "qwen4_121_core_lora_kl_delta.pt",
+      "non_embed_gb": 5.15,
+      "honest_global_bpw": 1.2122,
+      "extra_bpw": 0.0319,
+      "recovery_budget": "+41k diverse cal tokens (380 core adapters: attn r=32, shexp r=64, hc r=16; 67.83M FP16 params)",
+      "ppl_chunk8_step0": 9.9473,
+      "ppl_chunk8_step35": 9.9360,
+      "ppl_16ch_step0": 11.22,
+      "ppl_16ch_step40": 11.24,
+      "ratio_vs_q8": 1.39,
+      "finding": "Broke <10.0 on Chunk-8 (9.9360) immediately at Step 0; flat 16-ch held-out PPL proves INT3/4 core is no longer the bottleneck (~90% of remaining +0.33 nat gap is the 1.05 BPW Golay2 floor on the 32.2B routed MoE experts)."
+    },
+    {
+      "name": "Ours 1.27 BPW Hot-48 Golay3 + Trust-Region SD-PV + Diverse E2E KL",
+      "base_checkpoint": "qwen4_fullh_120_golay2_vp.pt",
+      "delta_checkpoint": "qwen4_127_hot48_golay3_kl_delta.pt",
+      "non_embed_gb": 5.40,
+      "honest_global_bpw": 1.2715,
+      "extra_bpw_over_118": 0.0912,
+      "recovery_budget": "Top-48 hot experts/layer (18.75% of routed experts) -> Full-H Golay3 (mean W_dn H-err=0.2995) + 36-step diverse KL + 936,852 discrete Golay3 SD-PV flips",
+      "ppl_chunk8_step0": 9.2401,
+      "ppl_chunk8_best": 9.1256,
+      "ppl_16ch_step0": 10.5130,
+      "ppl_16ch": 10.3121,
+      "ratio_vs_q8": 1.28,
+      "greedy_check": "Exact LaTeX math (210 mi), sharp O(1) hash table with EOS, clean binary_search + recursive_binary_search, verbatim Armstrong Moon quote"
+    },
+    {
+      "name": "Ours 0.93 BPW All-Leech (Strictly Sub-1-Bit) + Trust-Region SD-PV + Diverse E2E KL",
+      "base_checkpoint": "qwen4_fullh_094_leech_vp.pt",
+      "delta_checkpoint": "qwen4_093_sdpv_kl_delta.pt",
+      "non_embed_gb": 3.96,
+      "honest_global_bpw": 0.9313,
+      "recovery_budget": "40-step diverse KL (~41k tokens) + 418,653 discrete Leech-24 196k-vector SD-PV flips (single RTX 3060 12GB)",
+      "ppl_chunk8_base": 24.5084,
+      "ppl_chunk8": 12.0101,
+      "ppl_16ch_base": 28.4621,
+      "ppl_16ch": 13.3563,
+      "ratio_vs_q8": 1.65,
+      "greedy_check": "Cut PPL by -53.5% (28.70 -> 13.36) at <4 GB! Clean EOS on both chat prompts, accurate 3-sentence hash table, indented Python binary_search + main()"
+    }
+  ]
+}

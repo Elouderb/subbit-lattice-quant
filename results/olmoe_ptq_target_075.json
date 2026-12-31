@@ -1,0 +1,129 @@
+{
+  "config": "target_075",
+  "desc": "0.75 BPW Global: 4-tier (16 G2, 16 Le, 16 G1, 16 P50) + INT3-g128 Attn + FP16 Routers",
+  "fp_ppl": 10.213847663874066,
+  "bpw_global_non_embed": 0.7502701719765373,
+  "bpw_experts": 0.6457183659076691,
+  "bpw_attn": 3.1328125,
+  "wikitext2_ppl": 80.64837185399999,
+  "wikitext2_nll": 4.390098616568309,
+  "generations": [
+    "The theory of general relativity describes gravity as a general theory of the general theory of the general theory of general theory of general theory of general theory of general theory of",
+    "In computer science, a hash table is a key, a key, a key, a key, a key, a key, a key, a key,"
+  ],
+  "ptq_seconds": 712.6,
+  "layer_logs": [
+    {
+      "layer": 0,
+      "attn_h_err_mean": 0.042784358542398926,
+      "exp_bpw": 0.6478474537531534,
+      "herm_applied": 52,
+      "sec": 40.3
+    },
+    {
+      "layer": 1,
+      "attn_h_err_mean": 0.08673020432458653,
+      "exp_bpw": 0.6476482550303141,
+      "herm_applied": 50,
+      "sec": 36.7
+    },
+    {
+      "layer": 2,
+      "attn_h_err_mean": 0.11022083555027856,
+      "exp_bpw": 0.6455100377400717,
+      "herm_applied": 51,
+      "sec": 36.8
+    },
+    {
+      "layer": 3,
+      "attn_h_err_mean": 0.1083064374238601,
+      "exp_bpw": 0.6449822584788004,
+      "herm_applied": 40,
+      "sec": 36.9
+    },
+    {
+      "layer": 4,
+      "attn_h_err_mean": 0.11218663595098032,
+      "exp_bpw": 0.6452050606409708,
+      "herm_applied": 49,
+      "sec": 36.9
+    },
+    {
+      "layer": 5,
+      "attn_h_err_mean": 0.11202877570847317,
+      "exp_bpw": 0.6439430316289266,
+      "herm_applied": 50,
+      "sec": 36.9
+    },
+    {
+      "layer": 6,
+      "attn_h_err_mean": 0.10790834278555873,
+      "exp_bpw": 0.6437402566274008,
+      "herm_applied": 42,
+      "sec": 37.1
+    },
+    {
+      "layer": 7,
+      "attn_h_err_mean": 0.11593152777956492,
+      "exp_bpw": 0.643252412478129,
+      "herm_applied": 39,
+      "sec": 36.3
+    },
+    {
+      "layer": 8,
+      "attn_h_err_mean": 0.11408664656150658,
+      "exp_bpw": 0.6445151964823405,
+      "herm_applied": 31,
+      "sec": 36.5
+    },
+    {
+      "layer": 9,
+      "attn_h_err_mean": 0.11949262049795337,
+      "exp_bpw": 0.6451661586761475,
+      "herm_applied": 20,
+      "sec": 36.2
+    },
+    {
+      "layer": 10,
+      "attn_h_err_mean": 0.11226713446010896,
+      "exp_bpw": 0.6470403671264648,
+      "herm_applied": 4,
+      "sec": 36.2
+    },
+    {
+      "layer": 11,
+      "attn_h_err_mean": 0.1103621968696188,
+      "exp_bpw": 0.6454132000605265,
+      "herm_applied": 4,
+      "sec": 36.1
+    },
+    {
+      "layer": 12,
+      "attn_h_err_mean": 0.10748350671071391,
+      "exp_bpw": 0.6451690196990967,
+      "herm_applied": 0,
+      "sec": 36.1
+    },
+    {
+      "layer": 13,
+      "attn_h_err_mean": 0.10689855229269063,
+      "exp_bpw": 0.645331859588623,
+      "herm_applied": 0,
+      "sec": 36.1
+    },
+    {
+      "layer": 14,
+      "attn_h_err_mean": 0.10379734583133146,
+      "exp_bpw": 0.6463088989257812,
+      "herm_applied": 0,
+      "sec": 36.1
+    },
+    {
+      "layer": 15,
+      "attn_h_err_mean": 0.0941342197554311,
+      "exp_bpw": 0.6504203875859579,
+      "herm_applied": 11,
+      "sec": 36.2
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "bpw_total": 0.7825775260017032,
+  "bpw_lat": 0.7503662109375,
+  "bpw_lr": 0.0,
+  "mean_h_err": 0.21753843821822905,
+  "mean_w_err": 0.7420488945683654,
+  "time_s": 540.950045700185,
+  "nll": 6.397579663420377,
+  "ppl": 600.390131703206,
+  "preset": "leech_075_t1a_nodrift",
+  "name": "T1a: Leech-24 (0.75) + Outliers + BCD3 + Blk60 (no drift)",
+  "model": "NousResearch/Hermes-3-Llama-3.2-3B"
+}

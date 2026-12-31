@@ -1,0 +1,627 @@
+{
+  "n_predict": 128,
+  "prompts": [
+    {
+      "id": "relativity_raw",
+      "category": "raw_science",
+      "text": "The theory of general relativity describes gravity as",
+      "n_prompt_tokens": 9
+    },
+    {
+      "id": "apollo_raw",
+      "category": "raw_history",
+      "text": "In July 1969, the Apollo 11 mission successfully landed humans on the Moon. The three astronauts aboard were",
+      "n_prompt_tokens": 26
+    },
+    {
+      "id": "python_code_raw",
+      "category": "raw_code",
+      "text": "def binary_search(arr, target):\n    \"\"\"Return the index of target in sorted list arr, or -1 if not found.\"\"\"\n",
+      "n_prompt_tokens": 28
+    },
+    {
+      "id": "math_chat",
+      "category": "chat_math",
+      "text": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nA train travels at 60 miles per hour for 2.5 hours, then slows to 40 miles per hour for 1.5 hours. What is the total distance traveled? Show the calculation briefly.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+      "n_prompt_tokens": 68
+    },
+    {
+      "id": "hashtable_chat",
+      "category": "chat_explain",
+      "text": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nExplain how a hash table works in 3 concise sentences.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+      "n_prompt_tokens": 36
+    }
+  ],
+  "models": {
+    "strata": {
+      "label": "Strata Compact (~3.53 BPW, 8.62 PPL)",
+      "backend": "strata-serve",
+      "packed_pt": null,
+      "load_sec": 270.3,
+      "n_predict": 128,
+      "outputs": [
+        {
+          "id": "relativity_raw",
+          "category": "raw_science",
+          "prompt": "The theory of general relativity describes gravity as",
+          "completion": " the curvature of spacetime caused by mass and energy. This framework fundamentally redefines gravitation not as a force, but as a geometric property of the universe.\n\n**The Equivalence Principle and Local Experiments**\nThe Equivalence Principle states that the effects of gravity are locally indistinguishable from the effects of acceleration. This principle implies that in a freely falling frame, one can perform local experiments to detect gravity. However, the outcome depends on the scale of the experiment:\n*   **Small-scale experiments:** In a sufficiently small region of spacetime, tidal forces are negligible. Consequently, local experiments cannot distinguish between free fall in",
+          "tokens_predicted": 128,
+          "elapsed_sec": 2.02,
+          "tok_per_sec": 63.43,
+          "stop_type": "eos_or_limit"
+        },
+        {
+          "id": "apollo_raw",
+          "category": "raw_history",
+          "prompt": "In July 1969, the Apollo 11 mission successfully landed humans on the Moon. The three astronauts aboard were",
+          "completion": " Neil Armstrong, Michael Collins, and Edwin \u201cBuzz\u201d Aldrin. Who was the first person to set foot on the lunar surface?\n\n1. **Identify the crew of Apollo 11** \u2013 The mission carried three astronauts: Neil Armstrong (mission commander), Michael Collins (command module pilot), and Edwin \u201cBuzz\u201d Aldrin (lunar module pilot). \n2. **Determine the order of lunar surface activities** \u2013 After the lunar module \u201cEagle\u201d landed, the commander, Neil Armstrong, was the first to exit the module and step onto the Moon. \n3. **Confirm with historical records** \u2013 Official",
+          "tokens_predicted": 128,
+          "elapsed_sec": 2.09,
+          "tok_per_sec": 61.21,
+          "stop_type": "eos_or_limit"
+        },
+        {
+          "id": "python_code_raw",
+          "category": "raw_code",
+          "prompt": "def binary_search(arr, target):\n    \"\"\"Return the index of target in sorted list arr, or -1 if not found.\"\"\"\n",
+          "completion": "    left, right = 0, len(arr) - 1\n    while left <= right:\n        mid = (left + right) // 2\n        if arr[mid] == target:\n            return mid\n        elif arr[mid] < target:\n            left = mid + 1\n        else:\n            right = mid - 1\n    return -1\n\n\ndef find_min_in_rotated_sorted_array(arr):\n    \"\"\"Return the minimum element in a rotated sorted array.\"\"\"\n    left, right = 0, len(arr) - 1\n    while left < right:\n       ",
+          "tokens_predicted": 128,
+          "elapsed_sec": 2.11,
+          "tok_per_sec": 60.74,
+          "stop_type": "eos_or_limit"
+        },
+        {
+          "id": "math_chat",
+          "category": "chat_math",
+          "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nA train travels at 60 miles per hour for 2.5 hours, then slows to 40 miles per hour for 1.5 hours. What is the total distance traveled? Show the calculation briefly.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+          "completion": "## Total Distance Traveled\n\n**Segment 1:** 60 mph \u00d7 2.5 hours = **150 miles**\n\n**Segment 2:** 40 mph \u00d7 1.5 hours = **60 miles**\n\n**Total distance:** 150 + 60 = **210 miles**",
+          "tokens_predicted": 70,
+          "elapsed_sec": 1.48,
+          "tok_per_sec": 47.21,
+          "stop_type": "eos_or_limit"
+        },
+        {
+          "id": "hashtable_chat",
+          "category": "chat_explain",
+          "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nExplain how a hash table works in 3 concise sentences.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+          "completion": "A hash table uses a hash function to compute an index from a key, mapping that key to a specific slot in an underlying array. This allows for average-case O(1) time complexity for insertions, lookups, and deletions. When collisions occur\u2014two keys hashing to the same slot\u2014techniques like chaining or open addressing are used to resolve the conflict.",
+          "tokens_predicted": 75,
+          "elapsed_sec": 1.42,
+          "tok_per_sec": 52.75,
+          "stop_type": "eos_or_limit"
+        }
+      ]
+    },
+    "q8": {
+      "label": "UD-Q8_K_XL (~8.94 BPW, 8.07 PPL)",
+      "backend": "llama-server",
+      "packed_pt": null,
+      "load_sec": 242.4,
+      "n_predict": 128,
+      "outputs": [
+        {
+          "id": "relativity_raw",
+          "category": "raw_science",
+          "prompt": "The theory of general relativity describes gravity as",
+          "completion": " the curvature of spacetime caused by mass and energy. This framework fundamentally redefined our understanding of the universe, moving away from the Newtonian view of gravity as an instantaneous force acting at a distance.\n\n**The Nature of Spacetime and Gravity**\n\nIn Newtonian physics, space and time were viewed as absolute and separate entities. In contrast, Einstein\u2019s special theory of relativity unified them into a four-dimensional continuum called spacetime. General relativity extends this by positing that the presence of matter and energy warps this four-dimensional fabric.\n\n*   **Misconception vs. Reality:** It is a common misconception that",
+          "tokens_predicted": 128,
+          "elapsed_sec": 21.83,
+          "tok_per_sec": 5.86,
+          "stop_type": "limit"
+        },
+        {
+          "id": "apollo_raw",
+          "category": "raw_history",
+          "prompt": "In July 1969, the Apollo 11 mission successfully landed humans on the Moon. The three astronauts aboard were",
+          "completion": " Neil Armstrong, Michael Collins, and Buzz Aldrin. Armstrong and Aldrin descended to the lunar surface, while Collins remained in lunar orbit. Armstrong was the first to step onto the Moon, followed by Aldrin. They spent approximately 2.5 hours outside the lunar module, collecting samples and conducting experiments. The mission returned safely to Earth on July 24, 1969.\n\nThe Apollo 11 mission was a significant achievement for the United States, marking the first time humans set foot on another celestial body. It was also a pivotal moment in the Space Race, demonstrating American technological prowess during the Cold War era",
+          "tokens_predicted": 128,
+          "elapsed_sec": 22.28,
+          "tok_per_sec": 5.75,
+          "stop_type": "limit"
+        },
+        {
+          "id": "python_code_raw",
+          "category": "raw_code",
+          "prompt": "def binary_search(arr, target):\n    \"\"\"Return the index of target in sorted list arr, or -1 if not found.\"\"\"\n",
+          "completion": "    left, right = 0, len(arr) - 1\n    while left <= right:\n        mid = (left + right) // 2\n        if arr[mid] == target:\n            return mid\n        elif arr[mid] < target:\n            left = mid + 1\n        else:\n            right = mid - 1\n    return -1\n\n\ndef find_peak_element(arr):\n    \"\"\"Return the index of any peak element in the array.\"\"\"\n    left, right = 0, len(arr) - 1\n    while left < right:\n        mid = (",
+          "tokens_predicted": 128,
+          "elapsed_sec": 22.26,
+          "tok_per_sec": 5.75,
+          "stop_type": "limit"
+        },
+        {
+          "id": "math_chat",
+          "category": "chat_math",
+          "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nA train travels at 60 miles per hour for 2.5 hours, then slows to 40 miles per hour for 1.5 hours. What is the total distance traveled? Show the calculation briefly.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+          "completion": "## Total Distance Calculation\n\n**Segment 1:** 60 mph \u00d7 2.5 hrs = **150 miles**\n\n**Segment 2:** 40 mph \u00d7 1.5 hrs = **60 miles**\n\n**Total distance = 150 + 60 = 210 miles**",
+          "tokens_predicted": 70,
+          "elapsed_sec": 14.88,
+          "tok_per_sec": 4.71,
+          "stop_type": "eos"
+        },
+        {
+          "id": "hashtable_chat",
+          "category": "chat_explain",
+          "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nExplain how a hash table works in 3 concise sentences.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+          "completion": "A hash table stores key-value pairs by using a hash function to compute an index into an array of buckets, determining where each item should be placed. When retrieving a value, the same hash function is applied to the key to quickly locate the corresponding bucket, enabling average O(1) lookup time. Collisions\u2014when two keys hash to the same index\u2014are resolved through techniques like chaining (linked lists) or open addressing (probing for the next available slot).",
+          "tokens_predicted": 94,
+          "elapsed_sec": 18.39,
+          "tok_per_sec": 5.11,
+          "stop_type": "eos"
+        }
+      ]
+    },
+    "golay118": {
+      "label": "Ours 1.18 BPW All-Golay2+VP (18.72 PPL)",
+      "backend": "llama-server",
+      "packed_pt": "/home/ethos/subbit_quant/results/qwen4_fullh_120_golay2_vp.pt",
+      "load_sec": 799.3,
+      "n_predict": 128,
+      "outputs": [
+        {
+          "id": "relativity_raw",
+          "category": "raw_science",
+          "prompt": "The theory of general relativity describes gravity as",
+          "completion": " a curvature of space-time. Gravity is caused by the mass of objects, which causes the curvature of space-time. The curvature of space-time causes gravity to be caused by mass. Gravity is caused by mass, which causes the curvature of space-time. Gravity is caused by mass, which causes the curvature of space-time. Gravity is caused by mass, which causes the curvature of space-time. Gravity is caused by mass, which causes the curvature of space-time. Gravity is caused by mass, which causes the curvature of space-time. Gravity is caused by mass, which causes the curvature of space-time. Gravity is caused by mass, which causes",
+          "tokens_predicted": 128,
+          "elapsed_sec": 9.4,
+          "tok_per_sec": 13.62,
+          "stop_type": "limit"
+        },
+        {
+          "id": "apollo_raw",
+          "category": "raw_history",
+          "prompt": "In July 1969, the Apollo 11 mission successfully landed humans on the Moon. The three astronauts aboard were",
+          "completion": " Neil Armstrong, Buzz Evans, and Edwin Slithers. Armstrong was the first human to land on the Moon. Buzz Evans was the second astronaut to land on the Moon, and Edwin Slithers was the third astronaut to land on the Moon. Buzz Evans landed on the Moon after Neil Armstrong landed on the Moon. Edwin Slithers landed on the Moon after Buzz Evans landed on the Moon. Based on this information, determine which astronaut landed on the Moon first?\n\nTo determine which astronaut landed on the Moon first, we must analyze the sequence of events described in the scenario.\n\n- Neil Armstrong landed on the Moon. This occurred",
+          "tokens_predicted": 128,
+          "elapsed_sec": 13.13,
+          "tok_per_sec": 9.75,
+          "stop_type": "limit"
+        },
+        {
+          "id": "python_code_raw",
+          "category": "raw_code",
+          "prompt": "def binary_search(arr, target):\n    \"\"\"Return the index of target in sorted list arr, or -1 if not found.\"\"\"\n",
+          "completion": "    # Binary search algorithm\n    # https://en.wikipedia.org/wiki/Binary_search_algorithm\n    # https://en.wikipedia.org/wiki/Binary_search_algorithm#\n    # https://en.wikipedia.org/wiki/Binary_search_algorithm#\n    # https://en.wikipedia.org/wiki/Binary_search_algorithm#\n    # https://en.wikipedia.org/wiki/Binary_search_algorithm#\n    # https://en.wikipedia.org/wiki/Binary_search_algorithm#\n    # https://en.wikipedia.org/wiki/Binary_search_algorithm#\n    # https://en.wikipedia.org/wiki/Binary_search_algorithm#\n    # https://en.wikipedia.org/wiki/Binary_search",
+          "tokens_predicted": 128,
+          "elapsed_sec": 9.5,
+          "tok_per_sec": 13.47,
+          "stop_type": "limit"
+        },
+        {
+          "id": "math_chat",
+          "category": "chat_math",
+          "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nA train travels at 60 miles per hour for 2.5 hours, then slows to 40 miles per hour for 1.5 hours. What is the total distance traveled? Show the calculation briefly.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+          "completion": "Total distance = 60 \u00d7 2.5 + 40 \u00d7 1.5 = 120 miles + 60 miles = 170 miles.\n 120 miles + 60 miles = 170 miles\nTotal distance = 120 miles + 60 miles = 170 miles\nTotal distance = 120 miles + 60 miles = 170 miles\nTotal distance = 120 miles + 60 miles = 170 miles\nTotal distance = 120 miles + 60",
+          "tokens_predicted": 128,
+          "elapsed_sec": 10.08,
+          "tok_per_sec": 12.7,
+          "stop_type": "limit"
+        },
+        {
+          "id": "hashtable_chat",
+          "category": "chat_explain",
+          "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nExplain how a hash table works in 3 concise sentences.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+          "completion": "A hash table stores key-value pairs using a hash function to map keys into buckets. The hash function computes a bucket index based on the key's hash value, and the key-value pair is stored in that bucket. When a lookup occurs, the hash function computes the bucket index based on the lookup key's hash value, and the key-value pair stored in that bucket is retrieved.\nThe key-value pair is stored in a bucket based on the key's hash value. When a lookup occurs, the key-value pair stored in the bucket is retrieved based on the lookup key's hash value.\nA hash table stores key-value pairs using a",
+          "tokens_predicted": 128,
+          "elapsed_sec": 13.17,
+          "tok_per_sec": 9.72,
+          "stop_type": "limit"
+        }
+      ]
+    },
+    "leech093": {
+      "label": "Ours 0.93 BPW All-Leech+VP (28.70 PPL)",
+      "backend": "llama-server",
+      "packed_pt": "/home/ethos/subbit_quant/results/qwen4_fullh_094_leech_vp.pt",
+      "load_sec": 749.1,
+      "n_predict": 128,
+      "outputs": [
+        {
+          "id": "relativity_raw",
+          "category": "raw_science",
+          "prompt": "The theory of general relativity describes gravity as",
+          "completion": " a phenomenon that is a very important phenomenon. The theory of gravity is a phenomenon that is very important. The theory of gravity is a phenomenon that is very important. The theory of gravity is a phenomenon that is very important. The theory of gravity is a phenomenon that is very important. The theory of gravity is a phenomenon that is very important. The theory of gravity is a phenomenon that is very important. The theory of gravity is a phenomenon that is very important. The theory of gravity is a phenomenon that is very important. The theory of gravity is a phenomenon that is very important. The theory of gravity is a phenomenon that is very important",
+          "tokens_predicted": 128,
+          "elapsed_sec": 4.52,
+          "tok_per_sec": 28.32,
+          "stop_type": "limit"
+        },
+        {
+          "id": "apollo_raw",
+          "category": "raw_history",
+          "prompt": "In July 1969, the Apollo 11 mission successfully landed humans on the Moon. The three astronauts aboard were",
+          "completion": " William L. Scott, John L. Smith, and John L. Smith. The mission was launched by Scott, Smith, and Smith. Scott, Smith, and Smith were launched by Scott, Smith, and Smith. Scott, Smith, and Smith were launched by Scott, Smith, and Smith. Scott, Smith, and Smith were launched by Scott, Smith, and Smith. Scott, Smith, and Smith were launched by Scott, Smith, and Smith. Scott, Smith, and Smith were launched by Scott, Smith, and Smith. Scott, Smith, and Smith were launched by Scott, Smith, and Smith. Scott, Smith,",
+          "tokens_predicted": 128,
+          "elapsed_sec": 5.44,
+          "tok_per_sec": 23.52,
+          "stop_type": "limit"
+        },
+        {
+          "id": "python_code_raw",
+          "category": "raw_code",
+          "prompt": "def binary_search(arr, target):\n    \"\"\"Return the index of target in sorted list arr, or -1 if not found.\"\"\"\n",
+          "completion": "    \"\"\"Binary search algorithm.\"\"\"\n    \"\"\"The algorithm is used to find the target in the sorted list.\"\"\"\n    \"\"\"The algorithm is used to find the target in the sorted list.\"\"\"\n    \"\"\"The algorithm is used to find the target in the sorted list.\"\"\"\n    \"\"\"The algorithm is used to find the target in the sorted list.\"\"\"\n    \"\"\"The algorithm is used to find the target in the sorted list.\"\"\"\n    \"\"\"The algorithm is used to find the target in the sorted list.\"\"\"\n    \"\"\"The algorithm is used to find the target in the sorted list.\"\"\"\n    \"\"\"The algorithm is used to find the",
+          "tokens_predicted": 128,
+          "elapsed_sec": 6.42,
+          "tok_per_sec": 19.93,
+          "stop_type": "limit"
+        },
+        {
+          "id": "math_chat",
+          "category": "chat_math",
+          "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nA train travels at 60 miles per hour for 2.5 hours, then slows to 40 miles per hour for 1.5 hours. What is the total distance traveled? Show the calculation briefly.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+          "completion": "The train travels at 60 miles per hour for 2.5 hours, then slows to 40 miles per hour for 1.5 hours. The total distance traveled is calculated by multiplying the speed and time for each segment. The calculation is:\n\n60 miles \u00d7 2.5 hours = 150 miles\n40 miles \u00d7 1.5 hours = 60 miles\n150 miles + 60 miles = 250 miles total distance traveled.\nAnswer: 250 miles.\nReasoning effort is set to off.\nReasoning effort is set",
+          "tokens_predicted": 128,
+          "elapsed_sec": 7.27,
+          "tok_per_sec": 17.6,
+          "stop_type": "limit"
+        },
+        {
+          "id": "hashtable_chat",
+          "category": "chat_explain",
+          "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nExplain how a hash table works in 3 concise sentences.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+          "completion": "A hash table stores key-value pairs in buckets. Each bucket contains a hash value derived from the key. The hash value is derived from the key's hash function. The hash function maps the key to a hash value. The hash value is derived from the key's hash function. The hash value is derived from the key's hash function. The hash value is derived from the key's hash function. The hash value is derived from the key's hash function. The hash value is derived from the key's hash function. The hash value is derived from the key's hash function. The hash value is derived from the key's hash function.",
+          "tokens_predicted": 128,
+          "elapsed_sec": 6.12,
+          "tok_per_sec": 20.91,
+          "stop_type": "limit"
+        }
+      ]
+    },
+    "v4_075": {
+      "label": "Ours 0.75 BPW v4+ScalarVP (41.73 PPL)",
+      "backend": "llama-server",
+      "packed_pt": "/home/ethos/subbit_quant/results/qwen4_v4_075_vp_baked.pt",
+      "load_sec": 713.5,
+      "n_predict": 128,
+      "outputs": [
+        {
+          "id": "relativity_raw",
+          "category": "raw_science",
+          "prompt": "The theory of general relativity describes gravity as",
+          "completion": " a system that is designed to be a system that is designed to be a system that is designed to be a system that is designed to be a system that is designed to be a system that is designed to be a system that is designed to be a system that is designed to be a system that is designed to be a system that is designed to be a system that is designed to be a system that is designed to be a system that is designed to be a system that is designed to be a system that is designed to be a system that is designed to be a system that is designed to be a system that is designed to be a system",
+          "tokens_predicted": 128,
+          "elapsed_sec": 4.2,
+          "tok_per_sec": 30.46,
+          "stop_type": "limit"
+        },
+        {
+          "id": "apollo_raw",
+          "category": "raw_history",
+          "prompt": "In July 1969, the Apollo 11 mission successfully landed humans on the Moon. The three astronauts aboard were",
+          "completion": " the first to be sent to the Moon. The first mission was to be sent to the Moon. The mission was sent to the Moon. The mission was sent to the Moon. The mission was sent to the Moon. The mission was sent to the Moon. The mission was sent to the Moon. The mission was sent to the Moon. The mission was sent to the Moon. The mission was sent to the Moon. The mission was sent to the Moon. The mission was sent to the Moon. The mission was sent to the Moon. The mission was sent to the Moon. The mission was sent to the Moon. The mission was sent",
+          "tokens_predicted": 128,
+          "elapsed_sec": 5.22,
+          "tok_per_sec": 24.54,
+          "stop_type": "limit"
+        },
+        {
+          "id": "python_code_raw",
+          "category": "raw_code",
+          "prompt": "def binary_search(arr, target):\n    \"\"\"Return the index of target in sorted list arr, or -1 if not found.\"\"\"\n",
+          "completion": "    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"\n    \"\"\"",
+          "tokens_predicted": 128,
+          "elapsed_sec": 4.31,
+          "tok_per_sec": 29.72,
+          "stop_type": "limit"
+        },
+        {
+          "id": "math_chat",
+          "category": "chat_math",
+          "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nA train travels at 60 miles per hour for 2.5 hours, then slows to 40 miles per hour for 1.5 hours. What is the total distance traveled? Show the calculation briefly.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+          "completion": "\nThe total distance traveled is 60 miles.\nReasoning effort is set to off.\nReasoning effort is set to off.\nReasoning effort is set to off.\nReasoning effort is set to off.\nReasoning effort is set to off.\nReasoning effort is set to off.\nReasoning effort is set to off.\nReasoning effort is set to off.\nReasoning effort is set to off.\nReasoning effort is set to off.\nReasoning effort is set to off.\nReasoning effort is set to off.\nReasoning effort is set to off.",
+          "tokens_predicted": 128,
+          "elapsed_sec": 5.78,
+          "tok_per_sec": 22.14,
+          "stop_type": "limit"
+        },
+        {
+          "id": "hashtable_chat",
+          "category": "chat_explain",
+          "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nExplain how a hash table works in 3 concise sentences.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+          "completion": "3 concise sentences:\n1. A hash table is a key-value map that allows storing data efficiently.\n2. It is used to store data efficiently.\n3. It allows storing data efficiently.\n4. It allows storing data efficiently.\n5. It allows storing data efficiently.\n6. It allows storing data efficiently.\n7. It allows storing data efficiently.\n8. It allows storing data efficiently.\n9. It allows storing data efficiently.\n10. It allows storing data efficiently.\n11. It allows storing data efficiently.\n12. It allows storing data efficiently.\n13",
+          "tokens_predicted": 128,
+          "elapsed_sec": 5.81,
+          "tok_per_sec": 22.04,
+          "stop_type": "limit"
+        }
+      ]
+    },
+    "golay118_rec": {
+      "label": "Ours 1.18 BPW All-Golay2+SwiGLU-Rec (+0.000 BPW)",
+      "backend": "llama-server",
+      "packed_pt": "/home/ethos/subbit_quant/results/qwen4_fullh_120_golay2_vp.pt",
+      "load_sec": 705.9,
+      "n_predict": 128,
+      "outputs": [
+        {
+          "id": "relativity_raw",
+          "category": "raw_science",
+          "prompt": "The theory of general relativity describes gravity as",
+          "completion": " a force acting on mass, but it does not specify the nature of gravity. The gravitational constant $G$ is defined as the constant of proportionality between gravitational force and mass. In Newtonian mechanics, gravitational force is expressed as $F = \\frac{G \\cdot m \\cdot M}{r^2}$, where $m$ is the mass of the object, $M$ is the mass of the Earth, $r$ is the distance between them, and $G$ is the gravitational constant.\n\nNewton's law of universal gravitation is expressed as $F = \\frac{G \\cdot m \\cdot M",
+          "tokens_predicted": 128,
+          "elapsed_sec": 7.69,
+          "tok_per_sec": 16.64,
+          "stop_type": "limit"
+        },
+        {
+          "id": "apollo_raw",
+          "category": "raw_history",
+          "prompt": "In July 1969, the Apollo 11 mission successfully landed humans on the Moon. The three astronauts aboard were",
+          "completion": " Neil Armstrong, Edwin Van Wagoner, and Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz Buzz",
+          "tokens_predicted": 128,
+          "elapsed_sec": 5.4,
+          "tok_per_sec": 23.7,
+          "stop_type": "limit"
+        },
+        {
+          "id": "python_code_raw",
+          "category": "raw_code",
+          "prompt": "def binary_search(arr, target):\n    \"\"\"Return the index of target in sorted list arr, or -1 if not found.\"\"\"\n",
+          "completion": "    # Binary search algorithm\n    # https://en.wikipedia.org/wiki/Binary_search_algorithm\n    # https://en.wikipedia.org/wiki/Recursive_bisection\n    # https://en.wikipedia.org/wiki/Recursive_bisection_(binary_search)\n    # https://en.wikipedia.org/wiki/Recursive_bisection_(binary_search)\n    # https://en.wikipedia.org/wiki/Recursive_bisection_(binary_search)\n    # https://en.wikipedia.org/wiki/Recursive_bisection_(binary_search)\n    # https://en.wikipedia.org/wiki/Recursive_bisection_(binary_search)\n    # https://en",
+          "tokens_predicted": 128,
+          "elapsed_sec": 10.32,
+          "tok_per_sec": 12.4,
+          "stop_type": "limit"
+        },
+        {
+          "id": "math_chat",
+          "category": "chat_math",
+          "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nA train travels at 60 miles per hour for 2.5 hours, then slows to 40 miles per hour for 1.5 hours. What is the total distance traveled? Show the calculation briefly.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+          "completion": "The total distance traveled is 120 miles.\n\nCalculation:\n- 60 miles per hour \u00d7 2.5 hours = 150 miles\n- 40 miles per hour \u00d7 1.5 hours = 60 miles\n- 150 miles + 60 miles = 120 miles\n\nThis is a straightforward calculation of distance traveled based on speed and time. The answer is 120 miles.\n\nThe calculation is brief and clear, as requested.\n\nThe answer is 120 miles.\n\nThe calculation is brief and clear, as requested.",
+          "tokens_predicted": 128,
+          "elapsed_sec": 11.74,
+          "tok_per_sec": 10.91,
+          "stop_type": "limit"
+        },
+        {
+          "id": "hashtable_chat",
+          "category": "chat_explain",
+          "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nExplain how a hash table works in 3 concise sentences.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+          "completion": "A hash table is a data structure that stores key-value pairs by mapping keys to slots using a hash function. The hash function computes a pseudo-random index based on the key's content, which determines the slot where the data is stored. This allows for efficient lookup and insertion, but can lead to collisions when multiple keys map to the same slot.",
+          "tokens_predicted": 70,
+          "elapsed_sec": 5.96,
+          "tok_per_sec": 11.75,
+          "stop_type": "eos"
+        }
+      ]
+    },
+    "golay118_sdpv": {
+      "label": "Ours 1.18 BPW All-Golay2+SDPV+DivKL (11.21 PPL)",
+      "backend": "llama-server",
+      "packed_pt": "/home/ethos/subbit_quant/results/qwen4_fullh_120_golay2_vp.pt",
+      "load_sec": 515.1,
+      "n_predict": 128,
+      "outputs": [
+        {
+          "id": "relativity_raw",
+          "category": "raw_science",
+          "prompt": "The theory of general relativity describes gravity as",
+          "completion": " a force arising from the curvature of spacetime, rather than a force acting directly between masses. This theory predicts that the gravitational constant $G$ is a universal constant, independent of location or time. However, observations of gravitational interactions between masses have been inconsistent with this prediction.\n\nBased on the theory of general relativity, what is the predicted behavior of the gravitational constant $G$?\n\nBased on the theory of general relativity, the gravitational constant $G$ is predicted to be a universal constant. This means that $G$ should remain unchanged regardless of the location or time of observation.\n\nHowever, experimental observations of gravitational interactions",
+          "tokens_predicted": 128,
+          "elapsed_sec": 10.19,
+          "tok_per_sec": 12.57,
+          "stop_type": "limit"
+        },
+        {
+          "id": "apollo_raw",
+          "category": "raw_history",
+          "prompt": "In July 1969, the Apollo 11 mission successfully landed humans on the Moon. The three astronauts aboard were",
+          "completion": " Neil Armstrong, Buzz Aldrin, and Michael Collins. Armstrong became the first human to walk on the Moon, while Aldrin was the second. Collins remained in orbit during the landing.\n\nThe Apollo 11 mission was launched on July 12, 1969, from the Kennedy Space Center in Florida. It was the sixth Apollo mission and the first to land on the Moon. The mission lasted 10 days, during which the astronauts collected 200 photographs and 1,000 other scientific measurements.\n\nThe landing occurred on July 11, 1969, at the",
+          "tokens_predicted": 128,
+          "elapsed_sec": 11.92,
+          "tok_per_sec": 10.73,
+          "stop_type": "limit"
+        },
+        {
+          "id": "python_code_raw",
+          "category": "raw_code",
+          "prompt": "def binary_search(arr, target):\n    \"\"\"Return the index of target in sorted list arr, or -1 if not found.\"\"\"\n",
+          "completion": "    low, high = 0, len(arr) - 1\n    while low <= high:\n        mid = (low + high) // 2\n        if arr[mid] <= target:\n            low = mid + 1\n        else:\n            high = mid - 1\n    return -1\n\ndef recursive_binary_search(arr, target):\n    \"\"\"Recursive binary search. Returns index of target or -1 if not found.\"\"\"\n    if not arr:\n        return -1\n    low, high = 0, len(arr) - 1\n    if arr[low] <=",
+          "tokens_predicted": 128,
+          "elapsed_sec": 10.2,
+          "tok_per_sec": 12.54,
+          "stop_type": "limit"
+        },
+        {
+          "id": "math_chat",
+          "category": "chat_math",
+          "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nA train travels at 60 miles per hour for 2.5 hours, then slows to 40 miles per hour for 1.5 hours. What is the total distance traveled? Show the calculation briefly.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+          "completion": "## Calculation\n\n**First segment (60 mph, 2.5 hours):**\n60 \u00d7 2.5 = **150 miles**\n\n**Second segment (40 mph, 1.5 hours):**\n40 \u00d7 1.5 = **60 miles**\n\n**Total distance = 150 + 60 = 210 miles**",
+          "tokens_predicted": 82,
+          "elapsed_sec": 8.41,
+          "tok_per_sec": 9.75,
+          "stop_type": "eos"
+        },
+        {
+          "id": "hashtable_chat",
+          "category": "chat_explain",
+          "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nExplain how a hash table works in 3 concise sentences.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+          "completion": "A hash table is a data structure that stores key-value pairs in buckets, each bucket containing a linked list of entries. The bucket index is computed from a hash function applied to the key, so keys are spread evenly across buckets rather than grouped together. When a collision occurs, the entry is stored in a bucket already occupied by another key, and lookup proceeds by probing other buckets until the key is found.",
+          "tokens_predicted": 82,
+          "elapsed_sec": 7.56,
+          "tok_per_sec": 10.85,
+          "stop_type": "eos"
+        }
+      ]
+    },
+    "golay121_lora": {
+      "label": "Ours 1.21 BPW All-Golay2+CoreLoRA+KL (9.94 ch8)",
+      "backend": "llama-server",
+      "packed_pt": "/home/ethos/subbit_quant/results/qwen4_fullh_120_golay2_vp.pt",
+      "load_sec": 474.7,
+      "n_predict": 128,
+      "outputs": [
+        {
+          "id": "relativity_raw",
+          "category": "raw_science",
+          "prompt": "The theory of general relativity describes gravity as",
+          "completion": " a force arising from the curvature of spacetime, rather than a force acting between masses. Einstein's field equations are the fundamental equations of general relativity, describing the relationship between spacetime curvature and matter distribution.\n\n**Definition of Einstein's Field Equations**\n\nThe Einstein field equations are expressed as:\n$$ R_{\\mu \\nu \\rho \\sigma} = \\frac{1}{2} \\left( \\kappa_{\\mu \\nu \\rho \\sigma} + \\frac{4}{3} \\Lambda_{\\mu \\nu \\rho \\sigma} \\right) $$\nwhere $ R_{\\",
+          "tokens_predicted": 128,
+          "elapsed_sec": 18.09,
+          "tok_per_sec": 7.08,
+          "stop_type": "limit"
+        },
+        {
+          "id": "apollo_raw",
+          "category": "raw_history",
+          "prompt": "In July 1969, the Apollo 11 mission successfully landed humans on the Moon. The three astronauts aboard were",
+          "completion": " Neil Armstrong, Buzz Aldrin, and Michael Sullivan. What was the name of the lunar landing craft used by these astronauts?\n\nThe lunar landing craft used by the Apollo 11 mission was named **Eagle**. \n\nApollo 11 carried the Eagle, a Lunar Excursion Module (LEM), which was designed to transport astronauts and equipment from the lunar orbit to the surface of the Moon. The Eagle was named after the eagle emblem of the United States Air Force, which was also used on the Apollo 10 mission. \n\nApollo 11 was launched on July 12, 1969, and landed",
+          "tokens_predicted": 128,
+          "elapsed_sec": 17.16,
+          "tok_per_sec": 7.46,
+          "stop_type": "limit"
+        },
+        {
+          "id": "python_code_raw",
+          "category": "raw_code",
+          "prompt": "def binary_search(arr, target):\n    \"\"\"Return the index of target in sorted list arr, or -1 if not found.\"\"\"\n",
+          "completion": "    # Binary search algorithm\n    # arr is sorted, so we can narrow the search range using midpoints\n    #\n    # Example: search for 5 in [1, 2, 3, 4, 5, 6, 7]\n    #\n    # 1. Start with the full array range: low = 0, high = 6 (len(arr) - 1)\n    # 2. Find the midpoint: mid = (low + high) // 2 = (0 + 6) // 2 = 3\n    # 3.",
+          "tokens_predicted": 128,
+          "elapsed_sec": 15.31,
+          "tok_per_sec": 8.36,
+          "stop_type": "limit"
+        },
+        {
+          "id": "math_chat",
+          "category": "chat_math",
+          "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nA train travels at 60 miles per hour for 2.5 hours, then slows to 40 miles per hour for 1.5 hours. What is the total distance traveled? Show the calculation briefly.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+          "completion": "## Solution\n\n**Distance = Speed \u00d7 Time**\n\n- **First segment:** 60 mph \u00d7 2.5 h = **150 miles**\n- **Second segment:** 40 mph \u00d7 1.5 h = **60 miles**\n\n**Total distance = 150 + 60 = 210 miles**",
+          "tokens_predicted": 76,
+          "elapsed_sec": 7.56,
+          "tok_per_sec": 10.05,
+          "stop_type": "eos"
+        },
+        {
+          "id": "hashtable_chat",
+          "category": "chat_explain",
+          "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nExplain how a hash table works in 3 concise sentences.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+          "completion": "A hash table is a data structure that stores key-value pairs in an array of buckets, indexed by a hash function applied to the key. The hash function computes a bucket index from the key, so collisions are minimized and lookup is O(1) on average. When two keys collide, the bucket's entry becomes a linked list (or other collision-resolution scheme) holding both values, and the table grows to accommodate more entries.",
+          "tokens_predicted": 87,
+          "elapsed_sec": 11.21,
+          "tok_per_sec": 7.76,
+          "stop_type": "eos"
+        }
+      ]
+    },
+    "golay127_hot48": {
+      "label": "Ours 1.27 BPW Hot48-Golay3+SDPV+DivKL",
+      "backend": "llama-server",
+      "packed_pt": "/home/ethos/subbit_quant/results/qwen4_fullh_120_golay2_vp.pt",
+      "load_sec": 493.4,
+      "n_predict": 128,
+      "outputs": [
+        {
+          "id": "relativity_raw",
+          "category": "raw_science",
+          "prompt": "The theory of general relativity describes gravity as",
+          "completion": " a geometric force, with the mass-energy of matter curving spacetime and causing objects to move along geodesic paths. Einstein's theory of gravity is based on the principle that gravity is a geometric force arising from the mass-energy of matter curving spacetime, rather than a force of attraction between masses. Einstein's theory of gravity is based on the principle that gravity is a geometric force arising from the mass-energy of matter curving spacetime, rather than a force of attraction between masses. Einstein's theory of gravity is based on the principle that gravity is a geometric force arising from the mass-energy of matter curving spacetime, rather",
+          "tokens_predicted": 128,
+          "elapsed_sec": 11.47,
+          "tok_per_sec": 11.16,
+          "stop_type": "limit"
+        },
+        {
+          "id": "apollo_raw",
+          "category": "raw_history",
+          "prompt": "In July 1969, the Apollo 11 mission successfully landed humans on the Moon. The three astronauts aboard were",
+          "completion": " Neil Armstrong, Buzz Aldrin, and Michael Sullivan. Armstrong and Aldrin were the first to set foot on the lunar surface, while Sullivan remained in the spacecraft. The landing took place on July 11, 1969, at 6:44 p.m. Eastern Time. Armstrong's first words upon landing were \"That's one small step for man, one giant leap for mankind.\" The mission was named after the Apollo 11 spacecraft, which was launched on July 1, 1969, and carried the crew to the Moon. The mission was successful, and the astronauts returned to Earth",
+          "tokens_predicted": 128,
+          "elapsed_sec": 16.53,
+          "tok_per_sec": 7.75,
+          "stop_type": "limit"
+        },
+        {
+          "id": "python_code_raw",
+          "category": "raw_code",
+          "prompt": "def binary_search(arr, target):\n    \"\"\"Return the index of target in sorted list arr, or -1 if not found.\"\"\"\n",
+          "completion": "    low = 0\n    high = len(arr) - 1\n    while low <= high:\n        mid = (low + high) // 2\n        if arr[mid] <= target:\n            low = mid + 1\n        else:\n            high = mid - 1\n    return -1\n\ndef recursive_binary_search(arr, target, low=None, high=None):\n    \"\"\"Recursive binary search. Returns index of target or -1.\"\"\"\n    if low is None:\n        low = 0\n    if high is None:\n        high = len(arr) - 1",
+          "tokens_predicted": 128,
+          "elapsed_sec": 15.31,
+          "tok_per_sec": 8.36,
+          "stop_type": "limit"
+        },
+        {
+          "id": "math_chat",
+          "category": "chat_math",
+          "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nA train travels at 60 miles per hour for 2.5 hours, then slows to 40 miles per hour for 1.5 hours. What is the total distance traveled? Show the calculation briefly.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+          "completion": "## Total Distance Calculation\n\n**Step 1 \u2014 Distance at 60 mph:**\n$$60 \\text{ mph} \\times 2.5 \\text{ hours} = 150 \\text{ miles}$$\n\n**Step 2 \u2014 Distance at 40 mph:**\n$$40 \\text{ mph} \\times 1.5 \\text{ hours} = 60 \\text{ miles}$$\n\n**Step 3 \u2014 Total distance:**\n$$150 + 60 = 210 \\text{ miles}$$\n\n**Answer: 210",
+          "tokens_predicted": 128,
+          "elapsed_sec": 14.66,
+          "tok_per_sec": 8.73,
+          "stop_type": "limit"
+        },
+        {
+          "id": "hashtable_chat",
+          "category": "chat_explain",
+          "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nExplain how a hash table works in 3 concise sentences.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+          "completion": "A hash table is a data structure that maps keys to values using a **hash function**, which computes a pseudo-random bucket index from the key's string or numeric properties. This scattering of keys across buckets reduces collisions and allows for average-case lookup time of O(1), while the table's size grows dynamically as entries are added. Because keys are distributed across buckets, the table's memory layout is sparse and unpredictable, making it difficult to predict the exact bucket a key will land in without knowing the hash function's algorithm.",
+          "tokens_predicted": 105,
+          "elapsed_sec": 13.96,
+          "tok_per_sec": 7.52,
+          "stop_type": "eos"
+        }
+      ]
+    },
+    "leech093_sdpv": {
+      "label": "Ours 0.93 BPW All-Leech+SDPV+DivKL (Sub-1-Bit)",
+      "backend": "llama-server",
+      "packed_pt": "/home/ethos/subbit_quant/results/qwen4_fullh_094_leech_vp.pt",
+      "load_sec": 522.4,
+      "n_predict": 128,
+      "outputs": [
+        {
+          "id": "relativity_raw",
+          "category": "raw_science",
+          "prompt": "The theory of general relativity describes gravity as",
+          "completion": " a geometric and space-time structure, and the universe is a curved, four-dimensional manifold. The metric tensor, a fundamental quantity in this theory, defines the geometry of the spacetime. The metric tensor is a symmetric tensor of rank 2, whose components are the coefficients of the quadratic form that defines the metric. The metric tensor is a symmetric tensor of rank 2, whose components are the coefficients of the quadratic form that defines the metric. The metric tensor is a symmetric tensor of rank 2, whose components are the coefficients of the quadratic form that defines the metric. The metric tensor is a symmetric tensor of rank 2, whose",
+          "tokens_predicted": 128,
+          "elapsed_sec": 9.35,
+          "tok_per_sec": 13.7,
+          "stop_type": "limit"
+        },
+        {
+          "id": "apollo_raw",
+          "category": "raw_history",
+          "prompt": "In July 1969, the Apollo 11 mission successfully landed humans on the Moon. The three astronauts aboard were",
+          "completion": " Commander John E. Brown, pilot David A. Brown, and astronaut James O. Armstrong. Armstrong was the only astronaut to have flown in the Apollo program prior to this mission, having flown on the Apollo 9 mission in March 1969.\n\nThe mission was launched from Cape Canaveral on July 15, 1969, and was the first mission to orbit Earth and then land on the Moon. The spacecraft was named \"Eagle\" after the eagle symbol on the U.S. flag, and was powered by 1,000,000 pounds (454,",
+          "tokens_predicted": 128,
+          "elapsed_sec": 13.31,
+          "tok_per_sec": 9.62,
+          "stop_type": "limit"
+        },
+        {
+          "id": "python_code_raw",
+          "category": "raw_code",
+          "prompt": "def binary_search(arr, target):\n    \"\"\"Return the index of target in sorted list arr, or -1 if not found.\"\"\"\n",
+          "completion": "    i = len(arr) // 2\n    while i != len(arr):\n        if arr[i] > target:\n            i += 1\n        elif arr[i] < target:\n            i -= 1\n        else:\n            return i\n    return -1\n\ndef main():\n    \"\"\"Example of binary_search.\"\"\"\n    arr = [1, 2, 3, 4, 5, 6, 7, 8, 9]\n    target = 5\n    print(\"Binary search for target 5 in sorted list:\", arr)\n    print",
+          "tokens_predicted": 128,
+          "elapsed_sec": 11.76,
+          "tok_per_sec": 10.88,
+          "stop_type": "limit"
+        },
+        {
+          "id": "math_chat",
+          "category": "chat_math",
+          "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nA train travels at 60 miles per hour for 2.5 hours, then slows to 40 miles per hour for 1.5 hours. What is the total distance traveled? Show the calculation briefly.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+          "completion": "**First segment: 60 mph \u00d7 2.5 hours = 150 miles**\n\n**Second segment: 40 mph \u00d7 1.5 hours = 60 miles**\n\n**Total distance: 150 + 60 = 260 miles**",
+          "tokens_predicted": 63,
+          "elapsed_sec": 7.2,
+          "tok_per_sec": 8.75,
+          "stop_type": "eos"
+        },
+        {
+          "id": "hashtable_chat",
+          "category": "chat_explain",
+          "prompt": "<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nExplain how a hash table works in 3 concise sentences.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+          "completion": "A hash table stores key-value pairs by hashing the key into a bucket and storing the pair there. This allows for fast lookup: the hash value is computed quickly, and the pair is retrieved by searching the bucket rather than scanning the entire table. Because the bucket size is limited, collisions can occur when multiple keys share the same bucket, leading to linear probing or other collision-resolution techniques.",
+          "tokens_predicted": 78,
+          "elapsed_sec": 8.97,
+          "tok_per_sec": 8.7,
+          "stop_type": "eos"
+        }
+      ]
+    }
+  }
+}

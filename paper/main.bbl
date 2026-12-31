@@ -1,0 +1,99 @@
+\begin{thebibliography}{12}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Chee et~al.(2023)Chee, Cai, Kuleshov, and De~Sa]{chee2023quip}
+Jerry Chee, Yaohui Cai, Volodymyr Kuleshov, and Christopher De~Sa.
+\newblock {QuIP}: 2-bit quantization of large language models with guarantees.
+\newblock In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, 2023.
+
+\bibitem[Conway and Sloane(1999)]{conway1999sphere}
+John~H. Conway and Neil J.~A. Sloane.
+\newblock \emph{Sphere Packings, Lattices and Groups}.
+\newblock Springer-Verlag, New York, 3rd edition, 1999.
+
+\bibitem[Egiazarian et~al.(2024)Egiazarian, Panferov, Kuznedelev, Frantar,
+  Babenko, and Alistarh]{egiazarian2024aqlm}
+Vage Egiazarian, Andrei Panferov, Denis Kuznedelev, Elias Frantar, Artem
+  Babenko, and Dan Alistarh.
+\newblock Extreme compression of large language models via additive
+  quantization.
+\newblock In \emph{International Conference on Machine Learning (ICML)}, 2024.
+
+\bibitem[Frantar et~al.(2023)Frantar, Ashkboos, Hoefler, and
+  Alistarh]{frantar2023gptq}
+Elias Frantar, Saleh Ashkboos, Torsten Hoefler, and Dan Alistarh.
+\newblock {GPTQ}: Accurate post-training quantization for generative
+  pre-trained transformers.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2023.
+
+\bibitem[Ma et~al.(2024)Ma, Wang, Ma, Wang, Wang, Huang, Dong, Wang, Xue, and
+  Wei]{ma2024bitnet}
+Shuming Ma, Hongyu Wang, Lingxiao Ma, Lei Wang, Wenhui Wang, Shaohan Huang,
+  Li~Dong, Ruiping Wang, Jilong Xue, and Furu Wei.
+\newblock The era of 1-bit {LLMs}: All large language models are in 1.58 bits.
+\newblock \emph{arXiv preprint arXiv:2402.17764}, 2024.
+
+\bibitem[Malinovskii et~al.(2024)Malinovskii, Mazur, Ilin, Kuznedelev,
+  Burlachenko, Yi, Alistarh, and Richt{\'a}rik]{malinovskii2024pvtuning}
+Vladimir Malinovskii, Denis Mazur, Ivan Ilin, Denis Kuznedelev, Konstantin
+  Burlachenko, Kai Yi, Dan Alistarh, and Peter Richt{\'a}rik.
+\newblock {PV-Tuning}: Beyond straight-through estimation for extreme {LLM}
+  compression.
+\newblock In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, 2024.
+
+\bibitem[Merity et~al.(2017)Merity, Xiong, Bradbury, and
+  Socher]{merity2017pointer}
+Stephen Merity, Caiming Xiong, James Bradbury, and Richard Socher.
+\newblock Pointer sentinel mixture models.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2017.
+
+\bibitem[Muennighoff et~al.(2025)Muennighoff, Soldaini, Groeneveld, Lo,
+  Morrison, Min, Shi, Walsh, Tafjord, Lambert, Gu, Arora, Bhagia, Schwenk,
+  Wadden, Wettig, Hui, Dettmers, Kiela, Farhadi, Smith, Koh, Singh, and
+  Hajishirzi]{muennighoff2025olmoe}
+Niklas Muennighoff, Luca Soldaini, Dirk Groeneveld, Kyle Lo, Jacob Morrison,
+  Sewon Min, Weijia Shi, Pete Walsh, Oyvind Tafjord, Nathan Lambert, Yuling Gu,
+  Shane Arora, Akshita Bhagia, Dustin Schwenk, David Wadden, Alexander Wettig,
+  Binyuan Hui, Tim Dettmers, Douwe Kiela, Ali Farhadi, Noah~A. Smith, Pang~Wei
+  Koh, Amanpreet Singh, and Hannaneh Hajishirzi.
+\newblock {OLMoE}: Open mixture-of-experts language models.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2025.
+
+\bibitem[Tseng et~al.(2024{\natexlab{a}})Tseng, Chee, Sun, Kuleshov, and
+  De~Sa]{tseng2024quipsharp}
+Albert Tseng, Jerry Chee, Qingyao Sun, Volodymyr Kuleshov, and Christopher
+  De~Sa.
+\newblock {QuIP\#}: Even better {LLM} quantization with hadamard incoherence
+  and lattice codebooks.
+\newblock In \emph{International Conference on Machine Learning (ICML)},
+  2024{\natexlab{a}}.
+
+\bibitem[Tseng et~al.(2024{\natexlab{b}})Tseng, Sun, Hou, and
+  De~Sa]{tseng2024qtip}
+Albert Tseng, Qingyao Sun, David Hou, and Christopher De~Sa.
+\newblock {QTIP}: Quantization with trellises and incoherence processing.
+\newblock In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, 2024{\natexlab{b}}.
+
+\bibitem[Yang et~al.(2024)Yang, Kautz, and Hatamizadeh]{yang2024gateddeltanet}
+Songlin Yang, Jan Kautz, and Ali Hatamizadeh.
+\newblock Gated delta networks: Improving mamba2 with delta rule.
+\newblock \emph{arXiv preprint arXiv:2412.06464}, 2024.
+
+\bibitem[Zhu et~al.(2024)Zhu, Huang, Huang, Zeng, Mao, Wu, Min, and
+  Zhou]{zhu2024hyperconnections}
+Defa Zhu, Hongzhi Huang, Zihao Huang, Yutao Zeng, Yunyao Mao, Banggu Wu, Qiyang
+  Min, and Xun Zhou.
+\newblock Hyper-connections.
+\newblock \emph{arXiv preprint arXiv:2409.19606}, 2024.
+
+\end{thebibliography}

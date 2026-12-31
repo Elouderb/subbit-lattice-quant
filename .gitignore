@@ -1,0 +1,39 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Large model checkpoints, caches & binary artifacts
+*.pt
+*.pth
+*.bin
+*.gguf
+*.safetensors
+*.strata
+*.so
+*.so.*
+*.dll
+
+# Upstream third-party reference code (not imported)
+qwen4_exp/
+
+# LaTeX intermediate build files (keep main.tex, main.pdf, references.bib, main.bbl, figures/*.pdf)
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.blg
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+paper/*.toc
+
+# Secrets & OS files
+.env
+.ZENODO
+*.key
+*.pem
+.DS_Store
+Thumbs.db

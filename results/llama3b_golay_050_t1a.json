@@ -1,0 +1,13 @@
+{
+  "bpw_total": 0.5326414903004965,
+  "bpw_lat": 0.500244140625,
+  "bpw_lr": 0.0,
+  "mean_h_err": 0.22979898068025562,
+  "mean_w_err": 0.9212540515831539,
+  "time_s": 395.25673700030893,
+  "nll": 10.334621302535622,
+  "ppl": 30780.027552506224,
+  "preset": "golay_050_t1a",
+  "name": "T1a: Golay-24 (0.50) + Outliers + BCD3 + Drift + Blk60",
+  "model": "NousResearch/Hermes-3-Llama-3.2-3B"
+}

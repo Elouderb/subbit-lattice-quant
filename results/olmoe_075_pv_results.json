@@ -1,0 +1,80 @@
+{
+  "bpw_global_non_embed": 0.7366001578111705,
+  "bpw_experts": 0.6314740354816119,
+  "bpw_attn": 3.1328125,
+  "fp_ppl": 10.213847663874066,
+  "best_ppl": 34.928815536140185,
+  "best_ratio": 3.4197509778495996,
+  "total_seconds": 3582.9,
+  "args": {
+    "init_ckpt": "D:\\quantization\\results\\olmoe_075_pv_best.pt",
+    "teacher_pt": "D:\\quantization\\results\\olmoe_fp_teacher_mix256.pt",
+    "warmup_steps": 0,
+    "pv_cycles": 12,
+    "polish_per_cycle": 2,
+    "pv_mbs": 4,
+    "cont_mbs": 4,
+    "flip_start": 0.0003,
+    "flip_end": 0.00015,
+    "attn_flip": 0.0,
+    "probe_gamma": 0.75,
+    "eval_every": 3,
+    "skip_init_eval": false
+  },
+  "history": [
+    {
+      "stage": "init_packed",
+      "cycle": 0,
+      "fw_ppl": 40.77836783997891,
+      "ppl": 39.30287746095813,
+      "nll": 3.6712977340310053
+    },
+    {
+      "stage": "pv_cycle_3",
+      "cycle": 3,
+      "fw_ppl": 38.25389191367144,
+      "ppl": 37.04354933926811,
+      "nll": 3.6120942296813845,
+      "pre_kl": 1.5910757780075073,
+      "post_kl0": 1.4586437940597534,
+      "exp_flip_pct": 0.028735771125996318,
+      "gens": []
+    },
+    {
+      "stage": "pv_cycle_6",
+      "cycle": 6,
+      "fw_ppl": 37.03493568955561,
+      "ppl": 35.77492134823975,
+      "nll": 3.577247126928281,
+      "pre_kl": 1.2845230102539062,
+      "post_kl0": 1.131805181503296,
+      "exp_flip_pct": 0.023752844700315252,
+      "gens": []
+    },
+    {
+      "stage": "pv_cycle_9",
+      "cycle": 9,
+      "fw_ppl": 36.47214353677754,
+      "ppl": 35.41558649061702,
+      "nll": 3.567152019582849,
+      "pre_kl": 0.9787466526031494,
+      "post_kl0": 0.8740582466125488,
+      "exp_flip_pct": 0.017453673558416552,
+      "gens": []
+    },
+    {
+      "stage": "pv_cycle_12",
+      "cycle": 12,
+      "fw_ppl": 36.13311013179079,
+      "ppl": 34.928815536140185,
+      "nll": 3.5533121485999417,
+      "pre_kl": 0.9459216594696045,
+      "post_kl0": 0.8554027080535889,
+      "exp_flip_pct": 0.014747313249050691,
+      "gens": [
+        "The theory of general relativity describes gravity as a universal property of the universe.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "In computer science, a hash table is used to store information about the computer.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "bpw_total": 1.6092671745064087,
+  "bpw_lat": 1.5849625007211536,
+  "bpw_lr": 0.0,
+  "mean_h_err": 0.18440519504880296,
+  "mean_w_err": 0.5560065915389937,
+  "time_s": 319.55426880018786,
+  "nll": 5.809159639063647,
+  "ppl": 333.3388829627368,
+  "preset": "ternary_158",
+  "name": "Control: Scalar Ternary (1.58) + Outliers + LDLQ",
+  "model": "NousResearch/Hermes-3-Llama-3.2-3B"
+}
