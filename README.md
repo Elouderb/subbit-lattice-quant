@@ -1,12 +1,14 @@
 # Sub-Bit and Near-1-Bit Quantization of 35B Mixture-of-Experts Language Models on a Single Consumer GPU
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25819128.svg)](https://doi.org/10.5281/zenodo.25819128)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Checkpoints-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/PieBoxx/Qwen4-35B-A3B-SubBit-Lattice-24D)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--2902--7856-A6CE39?logo=orcid)](https://orcid.org/0009-0003-2902-7856)
 [![Paper](https://img.shields.io/badge/Manuscript-PDF-red.svg)](paper/main.pdf)
 [![Paper License: CC BY 4.0](https://img.shields.io/badge/Paper-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 **Author:** Ethan Louderback ([ORCID: 0009-0003-2902-7856](https://orcid.org/0009-0003-2902-7856))  
 **Zenodo DOI:** [10.5281/zenodo.25819128](https://doi.org/10.5281/zenodo.25819128) ([Zenodo Record](https://zenodo.org/records/25819128))  
+**Hugging Face Checkpoints:** [`PieBoxx/Qwen4-35B-A3B-SubBit-Lattice-24D`](https://huggingface.co/PieBoxx/Qwen4-35B-A3B-SubBit-Lattice-24D)  
 **Manuscript PDF:** [`paper/main.pdf`](paper/main.pdf)
 
 ---
